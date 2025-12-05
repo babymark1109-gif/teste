@@ -1,0 +1,70 @@
+{   
+    "guildId": "817833802679582749",
+    "clientId": "1196229456013033482",
+
+    "errorHandFooter": "Endless Studios © 2023",
+    "errorHandImg": "https://i.imgur.com/veaVF7S.png",
+    
+    "ticketChannelId": "1046709478139105303",
+    "ticketCategory": "1046708904194744330",
+    "ticketLogId": "1054881585939357866",
+    "lojaChannelId": "1046711121081544754",
+
+    "ticketWarn1": "Você já possui um ticket aberto! Encerre o atual para abrir um novo.",
+    "ticketDesc1": "Seja bem vindo(a) ao seu **TICKET**, entraremos em contato em breve.",
+    "ticketDesc2": "Seja bem vindo(a) ao seu **TICKET**, entraremos em contato em breve.\nEspecifique sua dúvida, e estaremos respondendo o mais rápido possível.",
+    "ticketDesc3": "Seja bem vindo(a) ao seu **TICKET**, entraremos em contato em breve.",
+    "ticketDesc4": "Um novo ticket foi aberto por",
+    "ticketDesc5": "Caso queira entrar em **contato conosco** para fazer um orçamento ou discutir uma possível parceria, você está no lugar certo.\n",
+    "ticketDesc6": "Para abrir um ticket, por favor, clique no menu abaixo e selecione a categoria que melhor descreve a razão do seu contato!",
+    "ticketDesc7": "**Forneça** o **nome do produto** desejado **e** o **valor** para acelerar o processo de verificação para a administração.",
+    "ticketDesc8": "Sua compra foi criada com sucesso. Por favor, ao entrar no ticket forneça o nome do pacote e o valor para facilitar o processo de verificação.",
+    "ticketDesc9": "Seu ticket foi criado com sucesso.",
+    "ticketAuthor1": "> TICKET - Endless Studios",
+    "ticketAuthor2": "> TICKET - Endless Studios",
+    "ticketAuthor3": "> TICKET - Endless Studios",
+    "ticketAuthor4": "Forneça os detalhes",
+    "ticketDetails": "Compra Encaminhada",
+
+    "ticketColor1": "#000000",
+    "ticketColor2": "#000000",
+    "ticketColor3": "#000000",
+    "ticketColor4": "#000000",
+    "ticketColor5": "#000000",
+    "ticketColor6": "#000000",
+    "ticketColor7": "#000000",
+    "ticketColor8": "#000000",
+
+    "ticketImg": "https://i.imgur.com/TkFHzSM.png",
+
+
+    "NotifyRole1": "Moderador",
+    "NotifyRole2": "Admin",
+    "NotifyRole3": "Suporte",
+    "NotifyColor1": "#000000",
+    "NotifyColor2": "#000000",
+
+    "welcomeChannelId": "1046684598261788802",
+    "welcomeRoleId": "1046677484105646140",
+    "botStatus": "CLIENTES SATISFEITOS!💨",
+    "clientesRoleId": "1046677753958764564",
+    "welcomeMsgDesc1": "Bem vindo(a)! Você acaba de entrar na Endless Studios. Você é o paticipante de número",
+    "welcomeMsgDesc2": "á entrar no servidor!\nCaso tenha algum interesse ou alguma dúvida sinta-se à vontade abrindo um <#1046709478139105303> em nossa loja, será um prazer atendê-lo, acesse o [Instagram](https://www.instagram.com/baby.designer_ofc/) para conhecer nosso trabalho e confira também <#1046713553207443456> da loja.",
+    "welcomeMsgColor": "#000000",
+    "welcomeMsgImg": "https://i.imgur.com/zUyCVQn.png-",
+    "welcomeMsgFooter": "Atenciosamente ©Endless Studios • 2023",
+
+    "prodFooter": "Direito reservado ©Endless Studios • 2023",
+
+    "payUser1": "755584037661442060",
+    "payUser2": "353592261696815104",
+    "payData1": "Conta Mercado Pago\nChave: 66996300078\nNome: Fabio dos Santos Candido da Silva",
+    "payData2": "Conta NuBank\nChave: f3343977-f681-40e5-896c-da5afc5d2a6c\nNome: Luis Filipe Nunes Dias",
+    "payQR1": "https://media.discordapp.net/attachments/881298523528761384/1186777334368444437/image.png?ex=65947b85&is=65820685&hm=1d6f39326b24e6b8b79cbe66995a8a9dd3a716b78e6a24c6db069d3768cf02bb&format=webp&quality=lossless&",
+    "payQR2": "https://i.imgur.com/oCCKoXw.png",
+    "payColor1": "#000000",
+    "payColor2": "#000000"
+
+
+
+}

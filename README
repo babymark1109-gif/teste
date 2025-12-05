@@ -1,0 +1,62 @@
+Instalação do BOT:
+1. Para usar o discord.js, você precisará instalar o [Node.js](https://nodejs.org/en) discord.js v14 requer o Node v16.11.0 ou superior.
+    1.1 No Windows, é tão simples quanto instalar qualquer outro programa. Baixe a versão mais recente do site Node.js, abra o arquivo baixado e siga as etapas do instalador.
+
+2. Para usar o discord.js que é necessário para o BOT, você precisará instalá-lo via npm (gerenciador de pacotes do Node). O npm vem com todas as instalações do Node, então você não precisa se preocupar em instalá-lo.
+    2.1 No Windows:
+        Clique no diretório do arquivo do BOT e digite `cmd` e aperte ENTER" (C:\Users\Exemplo\Desktop\Exemplo\Discord Bot\essebot)
+        Ou então, pressione Win + R e execute cmd.exe e, em seguida, faça cd até diretório do BOT (ir até o diretório do BOT usando comando)
+    
+3. No CMD digite `npm init` e aperte ENTER 
+    3.1 Depois novamente digite `npm install discord.js` e aperte ENTER
+
+4. Depois vá na pasta em que estão os arquivos do BOT, clique no diretório EX: C:\Users\Exemplo\Desktop\Exemplo\Discord Bot\essebot e digite `cmd` e aperte ENTER
+    4.1 Feito isso digite `npm i` para garantir que tudo que o BOT precisa estará instalado.
+
+5. Agora você precisa pegar o `TOKEN` do BOT no Dev Portal e colocar no arquivo `.env`
+
+6. Agora você deve editar o arquivo de configuração do BOT `config.json` para que ele funcione corretamente.
+
+7. Pronto, para executar o BOT repita a etapa 4 e no CMD digite `node .`
+
+Se você fez tudo corretamente o BOT começará a carregar os comandos e eventos. 
+Assim que você receber a confirmação "[NOME DO BOT] começou a funcionar!"  significa que o BOT está online!
+
+OBS: Caso apareça qualquer outra coisa no console antes, junto ou depois da confirmação, as chances são de que você encontrou um ERRO no BOT! 
+Nesse caso você deve me contatar no Discord seja no privado ou no meu Servidor.
+
+UserTag Discord: eleeek
+
+
+
+Informações sobre o `config.json`:
+    --> guildId = Server ID do seu servidor, o bot já está configurado para seu servidor já que foi um serviço customizado, não altere isso sem consultar o desenvolvedor;
+
+    --> clientId = ID do bot que você pode obter no Dev Portal caso você esteja responsável por isso;
+    --> ticketChannelId = ID do canal onde você quer que o ticket fique disponivel (só dar /ticket);
+    --> ticketCategory = ID da categoria para onde irão os tickets abertos;
+    --> ticketLogId = ID do canal onde você quer armazenar as logs dos tickets;
+    --> lojaChannelId = ID do canal onde você quer usar o comando /produto (só pode 1 canal igual ao /ticket);
+    --> ticketColor = Cor das mensagens em Embed relacionadas aos tickets (todas as cores devem ser em hexadecimal, para isso so pesquisar no google);
+    --> ticketImg = Imagem do Embed de ticket;
+
+    --> NotifyRole1,2,3 = Tem que ser o nome das TAGs que você quer que receba notificação quando alguém abrir um ticket. Tem que ser três TAGs porque foi feito assim no código, caso você queria adicionar mais ou remover, terá que mexer no código!!
+
+    --> NotifyColor = Cor da mensagem em Embed que o BOT envia para notificar;
+    --> welcomeChannelId = ID do canal para postar as mensagens de boas vindas;
+    --> welcomeRoleId = ID da TAG que você quer que o BOT coloque nos usuários que entram no servidor;
+    --> botStatus = Status no perfil do BOT;
+    --> welcomeMsgColor = Cor da mensagem em Embed de boas-vindas;
+
+    --> prodBaseColor = Cor da mensagem em Embed do comando /produto;
+
+    --> payUser1 = ID do usuário 1 a utilizar o comando /pay; (babydesigner)
+    --> payUser2 = ID do usuário 2 a utilizar o comando /pay; (lunedesune)
+    --> payData1 = Info de pagamento do usuário 1;
+    --> payData2 = Info de pagamento do usuário 2;
+
+    --> payQR = Link de imagem do QR Code de pagamento (todos os links de imagens tem que ser links que funcionam no discord, ou seja, que a imagem aparece assim que envia o link no chat);
+
+    --> payColor = Cor da mensagem em Embed do comando /pay.
+
+    OBS: Quando for editar os textos no arquivo de configuração, note que existe um prefixo "\n" em alguns momentos, esse prefixo serve para realizar a quebra de linha (mudar de linha).

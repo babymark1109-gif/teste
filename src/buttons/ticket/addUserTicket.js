@@ -1,0 +1,73 @@
+const discord = require('discord.js');
+
+module.exports = {
+    config: {
+        customId: 'addUserTicket',
+    },
+    run: async (client, interaction) => {
+        if (!interaction.member.permissions.has('Administrator')) return interaction.reply({ content: 'Você não tem permissões para isso.', ephemeral: true });
+
+        const mentionEmbed = new discord.EmbedBuilder()
+            .setDescription('Forneça o ID do usuário que deseja adicionar ao ticket.')
+            .setColor('#000000');
+
+        await interaction.deferReply({ ephemeral: true });
+        await interaction.followUp({ embeds: [mentionEmbed] });
+
+        const filter = (msg) => msg.author.id === interaction.user.id && msg.content.trim();
+        const collector = interaction.channel.createMessageCollector({ filter, time: 30000, max: 1 });
+
+        collector.on('collect', async (collected) => {
+            if (collected.channel.id !== interaction.channelId) {
+                return;
+            }
+
+            const userId = collected.content.trim();
+
+            try {
+                const mentionedMember = await interaction.guild.members.fetch(userId);
+
+                if (mentionedMember) {
+
+                    const ticketChannelName = interaction.channel.name;
+
+                    const ticketChannel = interaction.guild.channels.cache.find(channel => channel.name === ticketChannelName && channel.type === discord.ChannelType.GuildText);
+
+                    if (ticketChannel && ticketChannel.type === discord.ChannelType.GuildText) {
+
+                        const existingPermissions = ticketChannel.permissionsFor(mentionedMember);
+
+                        if (!existingPermissions || !existingPermissions.has(discord.PermissionFlagsBits.ViewChannel) || !existingPermissions.has(discord.PermissionFlagsBits.SendMessages)) {
+
+                            try {
+
+                                await ticketChannel.permissionOverwrites.create(mentionedMember.id, {
+                                    ViewChannel: true,
+                                    SendMessages: true,
+                                });
+                        
+                                await interaction.followUp(`Usuário <@${mentionedMember.user.id}> foi adicionado ao ticket.`);
+                            } catch (error) {
+                                console.error(`Erro ao adicionar usuário ao ticket: ${error}`);
+                                await interaction.followUp('Ocorreu um erro ao adicionar o usuário ao ticket.');
+                            }
+                        } else {
+                            await interaction.followUp('O usuário já está adicionado ao ticket.');
+                        }
+                    } else {
+                        await interaction.followUp('Canal do ticket não encontrado.');
+                    }
+                }
+            } catch (error) {
+                console.error(`Erro ao procurar membro: ${error}`);
+                await interaction.followUp('Ocorreu um erro ao processar o usuário.');
+            }
+        });
+
+        collector.on('end', (collected, reason) => {
+            if (reason === 'time') {
+                interaction.followUp('Tempo expirado. Execute o comando novamente.');
+            }
+        });
+    },
+};

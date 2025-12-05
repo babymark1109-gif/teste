@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@discordjs/rest": "^2.2.0",
+    "discord-api-types": "^0.37.66",
+    "discord-html-transcripts": "^3.2.0",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "name": "endlessbot",
+  "description": "Instalação do BOT:\r 1. Para usar o discord.js, você precisará instalar o [Node.js](https://nodejs.org/en) discord.js v14 requer o Node v16.11.0 ou superior.\r     1.1 No Windows, é tão simples quanto instalar qualquer outro programa. Baixe a versão mais recente do site Node.js, abra o arquivo baixado e siga as etapas do instalador.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
